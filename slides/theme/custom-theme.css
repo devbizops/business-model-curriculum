@@ -1,0 +1,345 @@
+/**
+ * Custom Theme for Reveal.js
+ * Clean, simple, and consistent
+ * ADJUSTED: Reduced spacing to fit slides in browser window
+ */
+
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+
+:root {
+  --custom-red: #e73a2b;
+  --custom-charcoal: #30435B;
+  --custom-cadet: #9CAABD;
+  --custom-light-grey: #EEF2F6;
+  --custom-white: #FFFFFF;
+}
+
+/*********************************************
+ * GLOBAL STYLES
+ *********************************************/
+.reveal-viewport {
+  background: var(--custom-white);
+}
+
+.reveal {
+  font-family: 'Manrope', sans-serif;
+  font-size: 24px;  /* REDUCED from 28px */
+  font-weight: 400;
+  color: var(--custom-charcoal);
+}
+
+.reveal ::selection {
+  color: var(--custom-white);
+  background: var(--custom-red);
+  text-shadow: none;
+}
+
+/*********************************************
+ * HEADERS
+ *********************************************/
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4,
+.reveal h5,
+.reveal h6 {
+  margin: 0 0 15px 0;  /* REDUCED from 20px */
+  color: var(--custom-charcoal);
+  font-family: 'Manrope', sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: normal;
+  text-transform: none;
+  text-shadow: none;
+  word-wrap: break-word;
+  text-align: center;
+}
+
+.reveal h1 {
+  font-size: 2.5em;
+  color: var(--custom-red);
+  margin-bottom: 20px;  /* REDUCED from 25px */
+}
+
+.reveal h2 {
+  font-size: 1.8em;
+  color: var(--custom-charcoal);
+  margin-bottom: 15px;  /* REDUCED from 20px */
+}
+
+.reveal h3 {
+  font-size: 1.3em;
+  color: var(--custom-cadet);
+  font-weight: 600;
+  margin-bottom: 12px;  /* REDUCED from 15px */
+}
+
+.reveal h4 {
+  font-size: 1.2em;
+  color: var(--custom-charcoal);
+  font-weight: 600;
+}
+
+/*********************************************
+ * TEXT CONTENT
+ *********************************************/
+.reveal p {
+  margin: 10px 0;  /* REDUCED from 15px */
+  line-height: 1.4;  /* REDUCED from 1.5 */
+  text-align: left;
+}
+
+.reveal ul,
+.reveal ol {
+  text-align: left;
+  margin: 0 0 15px 40px;  /* REDUCED from 20px */
+}
+
+.reveal li {
+  margin: 6px 0;  /* REDUCED from 8px */
+  line-height: 1.4;  /* REDUCED from 1.5 */
+}
+
+.reveal strong,
+.reveal b {
+  font-weight: 700;
+  color: var(--custom-red);
+}
+
+.reveal em {
+  font-style: italic;
+  color: var(--custom-cadet);
+}
+
+/*********************************************
+ * SPECIAL CLASSES
+ *********************************************/
+
+/* Centered content (for big statements) */
+.reveal .center {
+  text-align: center !important;
+}
+
+.reveal .center p,
+.reveal .center ul,
+.reveal .center ol {
+  text-align: center !important;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Large emphasis text */
+.reveal .large-text {
+  font-size: 1.3em;
+  font-weight: 600;
+  color: var(--custom-red);
+  margin: 20px 0;  /* REDUCED from 25px */
+}
+
+/* Highlight boxes */
+.reveal .highlight-box {
+  background: var(--custom-light-grey);
+  padding: 12px 15px;  /* REDUCED from 20px */
+  border-radius: 8px;
+  margin: 12px 20px 12px 0;  /* REDUCED from 15px */
+  border-left: 5px solid var(--custom-red);
+  max-width: calc(100% - 40px);
+}
+
+/* Two-column layout */
+.reveal .columns {
+  display: flex;
+  gap: 20px;  /* REDUCED from 30px */
+  align-items: flex-start;
+  margin: 15px 20px 15px 0;  /* REDUCED from 20px */
+}
+
+.reveal .columns > div {
+  flex: 1;
+}
+
+/* Comparison columns (with vs) */
+.reveal .comparison {
+  display: flex;
+  gap: 40px;  /* REDUCED from 60px */
+  justify-content: center;
+  align-items: flex-start;
+  margin: 15px 20px 15px 0;  /* REDUCED from 20px */
+}
+
+.reveal .comparison > div {
+  flex: 1;
+  max-width: 42%;
+}
+
+/* Pros/cons styling */
+.reveal .pro {
+  color: #2ecc71;
+}
+
+.reveal .con {
+  color: var(--custom-red);
+}
+
+/* Example boxes */
+.reveal .example {
+  background: var(--custom-light-grey);
+  padding: 12px 15px;  /* REDUCED from 18px */
+  border-radius: 8px;
+  margin: 12px 20px 12px 0;  /* REDUCED from 15px */
+  border-left: 5px solid var(--custom-cadet);
+  font-size: 0.9em;
+  max-width: calc(100% - 40px);
+}
+
+/* Workshop instructions */
+.reveal .workshop {
+  background: var(--custom-light-grey);
+  padding: 15px;  /* REDUCED from 20px */
+  border-radius: 8px;
+  border: 3px solid var(--custom-red);
+  margin: 12px 20px 12px 0;  /* REDUCED from 15px */
+  max-width: calc(100% - 40px);
+}
+
+.reveal .workshop h3 {
+  color: var(--custom-red);
+  margin-top: 0;
+}
+
+/* Time indicators */
+.reveal .time-block {
+  display: block;
+  background: var(--custom-cadet);
+  color: white;
+  padding: 6px 14px;  /* REDUCED from 8px 16px */
+  border-radius: 5px;
+  font-weight: 600;
+  margin: 8px 0;  /* REDUCED from 10px */
+  width: fit-content;
+}
+
+/*********************************************
+ * SLIDE STRUCTURE
+ *********************************************/
+.reveal .slides {
+  text-align: left;
+  padding: 25px 30px 40px 30px;  /* REDUCED top from 30px, bottom from 50px */
+}
+
+.reveal .slide-background {
+  background: var(--custom-white);
+}
+
+/* Title slides */
+.reveal .title-slide {
+  text-align: center !important;
+}
+
+.reveal .title-slide h1,
+.reveal .title-slide h2,
+.reveal .title-slide p {
+  text-align: center !important;
+}
+
+/*********************************************
+ * LISTS - Clean checkmarks and X marks
+ *********************************************/
+.reveal ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.reveal ul li {
+  padding-left: 40px;
+  position: relative;
+}
+
+.reveal ul li:before {
+  content: "•";
+  position: absolute;
+  left: 10px;
+  color: var(--custom-red);
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+/* Override for specific markers */
+.reveal ul li.checkmark:before {
+  content: "✓";
+  color: #2ecc71;
+}
+
+.reveal ul li.xmark:before {
+  content: "✗";
+  color: var(--custom-red);
+}
+
+/*********************************************
+ * SPACING & READABILITY
+ *********************************************/
+.reveal .slides > section {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-top: 30px;  /* REDUCED from 40px */
+}
+
+/* Prevent overflow */
+.reveal .slides section {
+  overflow: auto;
+  height: 100%;
+  box-sizing: border-box;
+}
+
+/*********************************************
+ * LINKS
+ *********************************************/
+.reveal a {
+  color: var(--custom-red);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.reveal a:hover {
+  color: var(--custom-charcoal);
+  text-shadow: none;
+  border: none;
+}
+
+/*********************************************
+ * SPEAKER NOTES INDICATOR
+ *********************************************/
+.reveal aside.notes {
+  display: none;
+}
+
+/*********************************************
+ * FRAGMENTS
+ *********************************************/
+.reveal .fragment {
+  opacity: 0.4;
+}
+
+.reveal .fragment.visible {
+  opacity: 1;
+}
+
+/*********************************************
+ * PRINT STYLES
+ *********************************************/
+@media print {
+  .reveal {
+    font-size: 20px;
+  }
+  
+  .reveal h1 {
+    font-size: 2em;
+  }
+  
+  .reveal h2 {
+    font-size: 1.5em;
+  }
+}
